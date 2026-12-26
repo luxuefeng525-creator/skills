@@ -6,7 +6,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `final.mp4` | 1920×1080 / 28s / 30fps / H.264 + AAC，12.2 MB |
+| `final.mp4` | 1920×1080 / 41.77s / 30fps / H.264 + AAC（含中文旁白 + 自动音效），17.0 MB |
 | `cover.png` | 1920×1080 封面 |
 | `contact_sheet.jpg` | 4 帧联系表（2 / 8.5 / 14 / 21s） |
 | `frame_01_fasth3.jpg` | 路线 A：FastH3 双机样片 + 规格卡 |
@@ -22,6 +22,12 @@
 - `使用说明_短剧生产环境.md` → 提炼卖点与参数
 
 环境事实：RTX 5060 8GB / 32GB 内存 / ComfyUI 0.46.0 便携版 / 模型约 79.46GB 全本地 / 实测 22 帧 ≈ 85 秒。
+
+## 旁白（可选情感旁白链路，本案例已启用）
+
+Skill 本体**不擅自 TTS**（尊重"用你已有音色/不自动配音"的铁律），但提供可选链路：用外部 TTS 合成逐句 clips，再由 `build_voice.py` 按真实时长回写时间轴。本案例用 `edge-tts`（`zh-CN-XiaoxiaoNeural`）合成 5 句，`voice_emotion.py` 按 5 类预设自动分配 `rate/pitch/volume/pause`，`build_voice.py --emotion-spec` 装配为 `audio/narration.wav`。
+
+装配后 `timeline.total` 由 28s 变为 **41.77s**（按真实配音时长），需重跑字幕 → 导演 → 音效 → 门禁 → 渲染 → 合成。
 
 ## 时间轴结构（5 句）
 
@@ -42,7 +48,10 @@ $S = "<skill 目录>\scripts"
 # 1) 初始化横屏项目
 & python "$S\init_project.py" --path <proj> --profile douyin-landscape --brief brief.json
 # 2) 放入真实素材与 promo.css / promo.js，编辑 timeline.json
-# 3) 字幕 → 导演 → 音效
+# 2.5) 可选旁白：edge-tts 合成逐句 clips 到 audio/voice_clips/，再装配
+& python "$S\voice_emotion.py" --timeline <proj>\timeline.json --out <proj>\narration_spec.json
+& python "$S\build_voice.py" --project <proj> --emotion-spec <proj>\narration_spec.json
+# 3) 字幕 → 导演 → 音效（装配后必须按新时间轴重跑）
 & python "$S\build_captions.py" --project <proj>
 & python "$S\plan_direction.py" --project <proj> --brief brief.json --teardown teardown.json
 & python "$S\build_sfx.py" --project <proj>
