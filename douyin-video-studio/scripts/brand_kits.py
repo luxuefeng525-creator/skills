@@ -246,7 +246,9 @@ def main(argv=None):
         return 0
     res = check_all_brand_kits()
     if a.json:
-        print(json.dumps(res, ensure_ascii=False, indent=1))
+        out = json.dumps(res, ensure_ascii=True, indent=1)
+        sys.stdout.buffer.write(out.encode("utf-8"))
+        sys.stdout.buffer.write(b"\n")
     else:
         print("BRAND READABILITY CHECK %s | %d/%d PASS" % ("PASS" if res["pass"] else "FAIL", res["passed"], res["total"]))
         for k in res["kits"]:
