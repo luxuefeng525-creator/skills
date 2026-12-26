@@ -16,6 +16,10 @@
 
 ---
 
+## 案例
+
+- [ComfyUI 本地短剧生产环境 · 横屏宣传片](examples/comfyui-promo/)：用真实出片帧（FastH3 样片、Character Swap 三联对比）做 16:9 宣传片，含 `final.mp4`、封面、联系表、复现命令与门禁数据。
+
 # douyin-video-studio 使用指南（小白版）
 
 ## 它能帮你做什么
