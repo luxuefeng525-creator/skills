@@ -1,0 +1,20 @@
+{"id":"pos-01","should_trigger":true,"category":"制作","query":"帮我做一条抖音口播视频，主题是新手怎么用 AI 做读书笔记"}
+{"id":"pos-02","should_trigger":true,"category":"演示片","query":"我有一段软件录屏和配音，想做成 60 秒竖屏演示片，要有字幕、音效和封面"}
+{"id":"pos-03","should_trigger":true,"category":"横竖屏","query":"这条横屏教程视频想改成竖屏抖音版，字幕别被平台按钮挡住"}
+{"id":"pos-04","should_trigger":true,"category":"对标拆解","query":"先拆解这条同行爆款视频的黄金三秒和镜头节奏，再按它的公式做一条"}
+{"id":"pos-05","should_trigger":true,"category":"修复","query":"帮我修复现有项目里字幕被裁切、qa_layout 报安全区违规的问题"}
+{"id":"pos-06","should_trigger":true,"category":"可选增强","query":"给这个项目做一条带情感旁白和 BGM 混音的成片"}
+{"id":"pos-07","should_trigger":true,"category":"高质感","query":"把我们的产品功能介绍做成高质感动态演示片，要分镜、运镜和转场"}
+{"id":"pos-08","should_trigger":true,"category":"字幕成片","query":"给这批口播素材自动生成 SRT 字幕并逐帧渲染成 H.264 成片"}
+{"id":"pos-09","should_trigger":true,"category":"跨宿主","query":"我想把视频制作流程做成在 Claude、Codex、Cursor 都能用的自动化 skill"}
+{"id":"pos-10","should_trigger":true,"category":"类目","query":"抖音美食教程短视频，要求爆款钩子、逐镜节奏和自动音效"}
+{"id":"pos-11","should_trigger":true,"category":"录屏封面","query":"帮我把这条真机录屏剪成带中文字幕的竖屏短片，并做一张封面"}
+{"id":"pos-12","should_trigger":true,"category":"模板","query":"用数据卡场景模板和我自己的品牌配色，做一条 30 秒竖屏口播"}
+{"id":"neg-01","should_trigger":false,"category":"脚本","query":"只想写一段视频脚本，不用制作视频"}
+{"id":"neg-02","should_trigger":false,"category":"普通vlog","query":"剪一个普通旅行 vlog，不需要抖音风格"}
+{"id":"neg-03","should_trigger":false,"category":"海报","query":"帮我设计一张新品发布海报"}
+{"id":"neg-04","should_trigger":false,"category":"文章","query":"把这篇公众号文章改得更吸引人"}
+{"id":"neg-05","should_trigger":false,"category":"TTS","query":"给这段英文稿配一个英文语音文件，不涉及视频制作流程"}
+{"id":"neg-06","should_trigger":false,"category":"编程","query":"写一个 Python 脚本读取视频时长和码率元数据"}
+{"id":"neg-07","should_trigger":false,"category":"转码答疑","query":"ffmpeg 把 mov 转成 mp4 的命令参数怎么写"}
+{"id":"neg-08","should_trigger":false,"category":"硬件","query":"帮我看看电脑为什么风扇很响"}

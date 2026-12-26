@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "note": "douyin-video-studio v2.9 钩子策略覆写示例（只覆写少量类目/类型键，其余键自动沿用内置默认）。用法：plan_direction.py --print-hook-strategies --hook-strategies assets/hook-strategies.custom.example.json --compare-default；也可用于 --project 或环境变量 DOUYIN_HOOK_STRATEGIES_PATH。不要把本文件当作默认配置。",
+  "category_tails": {
+    "tech": ["3步搞定你的踩坑", "10秒直接省事"]
+  },
+  "category_tips": {
+    "tech": "科技类示例钩子：先点具体卡顿/弹窗痛点，再补数字步骤与结果"
+  },
+  "type_tips": {
+    "question": "提问类示例钩子：问句后 2–3 秒内必须接数字或结果词"
+  }
+}

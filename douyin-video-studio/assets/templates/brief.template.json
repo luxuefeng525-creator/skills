@@ -1,0 +1,21 @@
+{
+  "_doc": "需求拆解 brief：先答清这 10 项，再做视频。所有类目通用；category 留空时按主题/文案关键词自动归类。constraints 决定音效与广告边界。",
+  "topic": "一句话说清这条视频讲什么（例：电脑用久了变慢，怎么只读体检、不乱删东西）",
+  "category": "",
+  "goal": "让用户看完去做什么（例：知道软件能只读检查、点一下才动手）",
+  "audience": "谁会刷到：人群 + 场景（例：上班族，办公电脑 C 盘红了、怕删错）",
+  "platform": "douyin",
+  "duration_target": 30,
+  "tone": "克制、可信、不喊口号",
+  "key_points": ["最多 4 条，每条一句口语化的话", "证据/数字/对比放在前面", "结尾留一句记忆点"],
+  "must_show": ["真机画面/步骤/对比图等必须出现的内容"],
+  "avoid": ["不要喊口号", "不要出现隐私字段"],
+  "constraints": { "no_ad": true, "no_cta": true, "bgm": false, "sfx": true, "sfx_max_gain_db": 0 },
+  "scene_template": "",
+  "scene_template_values": {},
+  "_scene_template_values_doc": "可选 v2.19：按当前场景模板覆盖文案槽位。语义槽位：kicker/foot/title/sub/tagline/text/by/badge/delta/pill、main_metric{label,value,unit,pill}、metrics[{label,value,val}]、before/after{tag,big,unit,note}、items/steps[{title,note,num?}]、table{headers,rows}、quote{text,by}、alert{title,sub,items}、summary{items,tagline}、chart{title,badge,bars}；也可用模板 id 直写字段。留空 {} 时沿用默认示例文案，输出与 v2.18 逐字节一致；详见 SKILL.md 第 12 节。",
+  "brand_kit": "",
+  "bgm": { "track": "", "gain_db": -22, "duck": true, "lufs": -16, "true_peak_db": -1.0 },
+  "hook": { "text": "可留空；留空时用 timeline 第一句，并自动评分与补建议", "type": "" },
+  "reference_teardown": "teardown.json 的路径或内嵌对象（可选；拆了同行爆款就填这里，自动对标）"
+}

@@ -1,0 +1,35 @@
+{
+  "_doc": "同行爆款拆解输入模板（所有类目先拆再做）。先用宿主可用的浏览器/搜索/视频解析/语音转写工具把链接拆成下面字段（时间点以秒计），保存为 teardown_input.json，再跑：python scripts/viral_teardown.py --in teardown_input.json --out teardown.json --md teardown.md。不要编造数据：拿不到点赞就删掉 metrics 字段，只填你能确认的钩子/镜头/节奏/音效事实。",
+  "reference": {
+    "platform": "douyin",
+    "url": "",
+    "author": "",
+    "title": "",
+    "duration": 35.0,
+    "published": "",
+    "metrics": { "likes": 0, "comments": 0, "shares": 0, "saves": 0 },
+    "category": ""
+  },
+  "hook": {
+    "end": 3.0,
+    "type": "pain_point | contrarian | result_first | curiosity | number_list | identity_callout | benefit | question",
+    "text": "前 3 秒的文案原句（尽可能逐字）",
+    "visual": "前 3 秒画面描述（大字/特写/对比/故障画面/人物表情…）",
+    "payoff_at": 2.6
+  },
+  "shots": [
+    {
+      "t0": 0.0,
+      "t1": 2.2,
+      "visual": "画面内容（景别/主体/构图）",
+      "shot_size": "特写 | 近景 | 中景 | 全景",
+      "camera": "hook_punch | push_in | pull_out | dolly_in | snap_zoom | pan_right | pan_left | tilt_up | orbit | parallax | rack_focus | static",
+      "text": "这一镜的文案/字幕",
+      "sfx": "impact | whoosh | whip | pop | click | tick | ding | chime | riser | none",
+      "transition": "cut | zoom_punch | whip_left | whip_right | flash | blur_dissolve | push_up"
+    }
+  ],
+  "formula_hint": "",
+  "strengths": ["它为什么爆：1~3 条可验证的观察"],
+  "weak_spots": ["可改进点/不值得学的做法"]
+}

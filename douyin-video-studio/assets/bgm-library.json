@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "_doc": "v2.18 可选 BGM 库（5 首，纯标准库确定性合成，无版权风险）。用法：build_mix.py --project <proj> --audio <旁白> [--sfx <音效>] --bgm <id>；默认不启用 BGM。",
+ "tracks": [
+  {
+   "id": "warm-lofi",
+   "name": "暖阳 Lo-fi",
+   "mood": "温暖 / 日常 / 口播垫底",
+   "bpm": 78,
+   "progression": [[48, 52, 55, 59], [45, 48, 52, 55], [41, 45, 48, 52], [43, 47, 50, 54]],
+   "bars_per_chord": 1,
+   "pad_gain": 0.16,
+   "bass_gain": 0.12,
+   "pulse_gain": 0.055,
+   "hat_gain": 0.014,
+   "kick_gain": 0.030,
+   "arp": false
+  },
+  {
+   "id": "clean-tech",
+   "name": "科技清透",
+   "mood": "干净 / 理性 / 软件演示",
+   "bpm": 96,
+   "progression": [[45, 48, 52, 55], [41, 45, 48, 52], [48, 52, 55, 59], [43, 47, 50, 54]],
+   "bars_per_chord": 1,
+   "pad_gain": 0.13,
+   "bass_gain": 0.11,
+   "pulse_gain": 0.050,
+   "hat_gain": 0.016,
+   "kick_gain": 0.032,
+   "arp": true
+  },
+  {
+   "id": "soft-piano",
+   "name": "柔光钢琴",
+   "mood": "安静 / 叙事 / 情感收口",
+   "bpm": 72,
+   "progression": [[48, 52, 55, 59], [45, 48, 52, 55], [41, 45, 48, 52], [43, 47, 50, 54]],
+   "bars_per_chord": 2,
+   "pad_gain": 0.13,
+   "bass_gain": 0.09,
+   "pulse_gain": 0.070,
+   "hat_gain": 0.000,
+   "kick_gain": 0.000,
+   "arp": false
+  },
+  {
+   "id": "bright-pop",
+   "name": "明快节拍",
+   "mood": "轻快 / 节奏感 / 步骤清单",
+   "bpm": 110,
+   "progression": [[48, 52, 55, 59], [43, 47, 50, 54], [45, 48, 52, 55], [41, 45, 48, 52]],
+   "bars_per_chord": 1,
+   "pad_gain": 0.12,
+   "bass_gain": 0.11,
+   "pulse_gain": 0.060,
+   "hat_gain": 0.020,
+   "kick_gain": 0.040,
+   "arp": true
+  },
+  {
+   "id": "calm-ambient",
+   "name": "留白氛围",
+   "mood": "克制 / 留白 / 观点与金句",
+   "bpm": 60,
+   "progression": [[50, 53, 57, 60], [46, 50, 53, 57], [41, 45, 48, 52], [48, 52, 55, 59]],
+   "bars_per_chord": 2,
+   "pad_gain": 0.18,
+   "bass_gain": 0.10,
+   "pulse_gain": 0.030,
+   "hat_gain": 0.000,
+   "kick_gain": 0.000,
+   "arp": false
+  }
+ ]
+}

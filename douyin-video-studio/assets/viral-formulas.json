@@ -1,0 +1,103 @@
+{
+  "_doc": "爆款公式库：拆解同行爆款后，按信号词匹配公式 → 得到节拍(beats) → 映射成本片的场景角色(role) → plan_direction.py 再自动分配运镜/转场/音效。公式不是玄学，是可复用的节拍模板。",
+  "version": 1,
+  "formulas": [
+    {
+      "id": "pain-solution-proof",
+      "name": "痛点 → 方案 → 实证 → 收口",
+      "best_for": ["tech", "general", "finance", "ecommerce", "education"],
+      "signals": ["痛点", "烦", "怕", "卡", "麻烦", "问题", "解决", "实测", "结果", "一键", "清理", "工具"],
+      "rhythm": { "hook_sec": 3.0, "avg_shot_sec": 3.6, "sfx_density_per_10s": 7 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "痛点直击（≤3s，点名人群+具体场景）", "camera": "hook_punch", "transition_in": "cut", "sfx": ["impact"] },
+        { "n": 2, "role": "pain", "label": "痛点放大（怕出错/代价/对比）", "camera": "push_in", "transition_in": "blur_dissolve", "sfx": ["whoosh"] },
+        { "n": 3, "role": "demo", "label": "方案演示（真机/步骤/画面）", "camera": "dolly_in", "transition_in": "zoom_punch", "sfx": ["whoosh", "pop"] },
+        { "n": 4, "role": "proof", "label": "实证/数据/结果", "camera": "snap_zoom", "transition_in": "whip_left", "sfx": ["ding"] },
+        { "n": 5, "role": "ending", "label": "收口（一句话记住+不喊口号）", "camera": "pull_out", "transition_in": "blur_dissolve", "sfx": ["chime"] }
+      ]
+    },
+    {
+      "id": "contrarian-truth",
+      "name": "反常识 → 破误区 → 讲真相 → 给方法 → 总结",
+      "best_for": ["knowledge", "beauty", "finance", "general"],
+      "signals": ["其实", "不是", "以为", "误区", "真相", "千万别", "原来", "错的", "白做了", "90%"],
+      "rhythm": { "hook_sec": 3.0, "avg_shot_sec": 4.0, "sfx_density_per_10s": 6 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "反常识断言（否定大众做法）", "camera": "hook_punch", "transition_in": "cut", "sfx": ["impact"] },
+        { "n": 2, "role": "pain", "label": "指出误区与代价", "camera": "push_in", "transition_in": "push_up", "sfx": ["whoosh"] },
+        { "n": 3, "role": "reveal", "label": "说出真相/原理", "camera": "snap_zoom", "transition_in": "flash", "sfx": ["ding"] },
+        { "n": 4, "role": "demo", "label": "给正确方法/步骤", "camera": "dolly_in", "transition_in": "blur_dissolve", "sfx": ["click"] },
+        { "n": 5, "role": "ending", "label": "一句话总结", "camera": "pull_out", "transition_in": "push_up", "sfx": ["chime"] }
+      ]
+    },
+    {
+      "id": "result-first",
+      "name": "结果前置 → 过程拆解 → 复现步骤 → 收口",
+      "best_for": ["tech", "ecommerce", "food", "travel", "general"],
+      "signals": ["结果", "搞定", "省了", "变成", "从", "到手", "实测", "直接", "效果", "前后"],
+      "rhythm": { "hook_sec": 2.8, "avg_shot_sec": 3.2, "sfx_density_per_10s": 8 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "先给结果/对比（视觉冲击最大的一帧）", "camera": "hook_punch", "transition_in": "cut", "sfx": ["impact"] },
+        { "n": 2, "role": "demo", "label": "怎么做到的：第一步", "camera": "dolly_in", "transition_in": "zoom_punch", "sfx": ["whoosh"] },
+        { "n": 3, "role": "demo", "label": "第二步/关键设置", "camera": "pan_right", "transition_in": "whip_left", "sfx": ["pop"] },
+        { "n": 4, "role": "proof", "label": "复现结果/数据背书", "camera": "snap_zoom", "transition_in": "whip_right", "sfx": ["ding"] },
+        { "n": 5, "role": "ending", "label": "收口：一句话+记住点", "camera": "pull_out", "transition_in": "blur_dissolve", "sfx": ["chime"] }
+      ]
+    },
+    {
+      "id": "list-countdown",
+      "name": "数字清单 / 盘点体",
+      "best_for": ["knowledge", "finance", "ecommerce", "general"],
+      "signals": ["个", "招", "步", "种", "清单", "盘点", "第一", "第二", "最后", "必看"],
+      "rhythm": { "hook_sec": 2.5, "avg_shot_sec": 3.0, "sfx_density_per_10s": 8 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "数字承诺（N 个方法/细节）", "camera": "hook_punch", "transition_in": "cut", "sfx": ["impact"] },
+        { "n": 2, "role": "demo", "label": "第 1 条", "camera": "dolly_in", "transition_in": "whip_left", "sfx": ["pop"] },
+        { "n": 3, "role": "demo", "label": "第 2 条", "camera": "pan_right", "transition_in": "whip_left", "sfx": ["pop"] },
+        { "n": 4, "role": "demo", "label": "第 3 条", "camera": "snap_zoom", "transition_in": "whip_left", "sfx": ["pop"] },
+        { "n": 5, "role": "ending", "label": "收口：收藏/记住第几条", "camera": "pull_out", "transition_in": "zoom_punch", "sfx": ["chime"] }
+      ]
+    },
+    {
+      "id": "story-emotion",
+      "name": "故事共鸣体（场景 → 冲突 → 转折 → 领悟 → 收束）",
+      "best_for": ["story", "general", "education"],
+      "signals": ["那天", "后来", "记得", "深夜", "遗憾", "想你", "离开", "故事", "情感", "回忆", "如果"],
+      "rhythm": { "hook_sec": 3.5, "avg_shot_sec": 4.5, "sfx_density_per_10s": 4 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "一句场景/情绪钩子", "camera": "push_in", "transition_in": "cut", "sfx": ["whoosh"] },
+        { "n": 2, "role": "pain", "label": "冲突/遗憾细节", "camera": "rack_focus", "transition_in": "blur_dissolve", "sfx": ["whoosh"] },
+        { "n": 3, "role": "reveal", "label": "转折/领悟", "camera": "push_in", "transition_in": "blur_dissolve", "sfx": ["ding"] },
+        { "n": 4, "role": "ending", "label": "情绪收束（留白）", "camera": "breathe", "transition_in": "blur_dissolve", "sfx": ["chime"] }
+      ]
+    },
+    {
+      "id": "before-after",
+      "name": "前后对比体（before → after → 怎么做到 → 证据 → 收口）",
+      "best_for": ["beauty", "ecommerce", "tech", "food", "education"],
+      "signals": ["之前", "之后", "前后", "对比", "变化", "改造", "前后对比", "焕新"],
+      "rhythm": { "hook_sec": 2.8, "avg_shot_sec": 3.4, "sfx_density_per_10s": 8 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "Before 痛点画面（最真实的一帧）", "camera": "hook_punch", "transition_in": "cut", "sfx": ["impact"] },
+        { "n": 2, "role": "reveal", "label": "After 结果画面（闪白/拉远）", "camera": "pull_out", "transition_in": "flash", "sfx": ["ding"] },
+        { "n": 3, "role": "demo", "label": "关键一步/方法", "camera": "dolly_in", "transition_in": "zoom_punch", "sfx": ["whoosh"] },
+        { "n": 4, "role": "proof", "label": "证据/数据/细节特写", "camera": "snap_zoom", "transition_in": "whip_left", "sfx": ["pop"] },
+        { "n": 5, "role": "ending", "label": "收口", "camera": "push_in", "transition_in": "blur_dissolve", "sfx": ["chime"] }
+      ]
+    },
+    {
+      "id": "question-answer",
+      "name": "提问解答体（问 → 答 → 为什么 → 怎么做 → 总结）",
+      "best_for": ["knowledge", "education", "finance", "general"],
+      "signals": ["为什么", "怎么", "如何", "吗", "到底", "是不是", "能不能", "值不值", "哪个"],
+      "rhythm": { "hook_sec": 3.0, "avg_shot_sec": 4.2, "sfx_density_per_10s": 6 },
+      "beats": [
+        { "n": 1, "role": "hook", "label": "抛出观众正在想的问题", "camera": "hook_punch", "transition_in": "cut", "sfx": ["impact"] },
+        { "n": 2, "role": "reveal", "label": "先给结论（一句话答案）", "camera": "snap_zoom", "transition_in": "zoom_punch", "sfx": ["ding"] },
+        { "n": 3, "role": "pain", "label": "为什么（拆原因/误区）", "camera": "push_in", "transition_in": "blur_dissolve", "sfx": ["whoosh"] },
+        { "n": 4, "role": "demo", "label": "怎么做（方法/步骤）", "camera": "dolly_in", "transition_in": "push_up", "sfx": ["click"] },
+        { "n": 5, "role": "ending", "label": "总结记忆点", "camera": "pull_out", "transition_in": "blur_dissolve", "sfx": ["chime"] }
+      ]
+    }
+  ]
+}

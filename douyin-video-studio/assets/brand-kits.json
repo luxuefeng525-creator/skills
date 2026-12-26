@@ -1,0 +1,116 @@
+{
+ "version": 1,
+ "_doc": "v2.18 品牌套件（5 套）：配色 / 字幕样式 / 圆角 / 光效。brief 可选字段 brand_kit 选择；不传时保持 starter 默认样式，不写 brand.css。",
+ "brand_kits": [
+  {
+   "id": "amber",
+   "name": "暖阳琥珀",
+   "desc": "默认暖阳色：琥珀高亮 + 暖白字幕，适合知识口播与软件演示。",
+   "palette": {
+    "bg": "#0b0d12", "bg2": "#111624", "ink": "#f4eee3", "muted": "#a8aebc",
+    "accent": "#ffb84d", "accent2": "#ffcb6b", "accent_rgb": "255,184,77",
+    "accent_ink": "#9a5b08", "soft": "#fff0d6", "panel": "#0f131b",
+    "winbar_top": "#1c212c", "winbar_bottom": "#141821", "viewport": "#f4f1ea"
+   },
+   "caption": {
+    "color": "#ffffff", "highlight": "#ffcb6b", "weight": 700,
+    "shadow": "0 3px 18px rgba(0,0,0,.95),0 0 2px rgba(0,0,0,.8)"
+   },
+   "radius": {"window": "22px", "rail": "20px", "card": "20px"},
+   "glow": {
+    "color": "rgba(246,177,67,.10)",
+    "orb1": "radial-gradient(circle,rgba(246,170,60,.36),rgba(246,170,60,.08) 44%,rgba(246,170,60,0) 70%)",
+    "orb2": "radial-gradient(circle,rgba(56,190,178,.22),rgba(56,190,178,0) 68%)",
+    "orb3": "radial-gradient(circle,rgba(84,108,255,.20),rgba(84,108,255,0) 68%)"
+   }
+  },
+  {
+   "id": "ocean",
+   "name": "科技青蓝",
+   "desc": "冷色科技感：青蓝高亮 + 深海蓝底，适合电脑/数码/效率工具。",
+   "palette": {
+    "bg": "#070d14", "bg2": "#0c1a26", "ink": "#ecf5fb", "muted": "#93a8b8",
+    "accent": "#39c6ff", "accent2": "#7de3ff", "accent_rgb": "57,198,255",
+    "accent_ink": "#0b5f85", "soft": "#e4f7ff", "panel": "#0c1722",
+    "winbar_top": "#132536", "winbar_bottom": "#0c1722", "viewport": "#eef5fa"
+   },
+   "caption": {
+    "color": "#f8fdff", "highlight": "#7de3ff", "weight": 700,
+    "shadow": "0 3px 18px rgba(0,15,30,.95),0 0 2px rgba(0,0,0,.85)"
+   },
+   "radius": {"window": "18px", "rail": "16px", "card": "16px"},
+   "glow": {
+    "color": "rgba(57,198,255,.12)",
+    "orb1": "radial-gradient(circle,rgba(57,198,255,.34),rgba(57,198,255,.07) 44%,rgba(57,198,255,0) 70%)",
+    "orb2": "radial-gradient(circle,rgba(46,220,190,.20),rgba(46,220,190,0) 68%)",
+    "orb3": "radial-gradient(circle,rgba(80,120,255,.24),rgba(80,120,255,0) 68%)"
+   }
+  },
+  {
+   "id": "berry",
+   "name": "莓果暮光",
+   "desc": "柔和暮光感：莓果粉高亮 + 紫罗兰底，适合生活/情感/美妆内容。",
+   "palette": {
+    "bg": "#120a14", "bg2": "#1d1022", "ink": "#f7ecf7", "muted": "#b6a2b8",
+    "accent": "#e86aa6", "accent2": "#ff9ac9", "accent_rgb": "232,106,166",
+    "accent_ink": "#8f2a5d", "soft": "#ffe6f2", "panel": "#1b1020",
+    "winbar_top": "#2a1832", "winbar_bottom": "#1b1020", "viewport": "#f7eff5"
+   },
+   "caption": {
+    "color": "#fff7fc", "highlight": "#ff9ac9", "weight": 800,
+    "shadow": "0 3px 18px rgba(25,0,20,.95),0 0 2px rgba(0,0,0,.85)"
+   },
+   "radius": {"window": "26px", "rail": "22px", "card": "22px"},
+   "glow": {
+    "color": "rgba(232,106,166,.12)",
+    "orb1": "radial-gradient(circle,rgba(232,106,166,.34),rgba(232,106,166,.08) 44%,rgba(232,106,166,0) 70%)",
+    "orb2": "radial-gradient(circle,rgba(150,90,255,.22),rgba(150,90,255,0) 68%)",
+    "orb3": "radial-gradient(circle,rgba(255,150,120,.20),rgba(255,150,120,0) 68%)"
+   }
+  },
+  {
+   "id": "forest",
+   "name": "森林护眼",
+   "desc": "低饱和自然绿：护眼耐看，适合健康/教育/长期陪伴类内容。",
+   "palette": {
+    "bg": "#08120d", "bg2": "#0d1d16", "ink": "#eef5ef", "muted": "#9fb3a6",
+    "accent": "#58c98a", "accent2": "#9ae6b4", "accent_rgb": "88,201,138",
+    "accent_ink": "#1f6b42", "soft": "#e5f7ec", "panel": "#0d1a13",
+    "winbar_top": "#173023", "winbar_bottom": "#0d1a13", "viewport": "#eef4ef"
+   },
+   "caption": {
+    "color": "#f7fff9", "highlight": "#9ae6b4", "weight": 700,
+    "shadow": "0 3px 18px rgba(0,12,6,.95),0 0 2px rgba(0,0,0,.85)"
+   },
+   "radius": {"window": "20px", "rail": "18px", "card": "18px"},
+   "glow": {
+    "color": "rgba(88,201,138,.11)",
+    "orb1": "radial-gradient(circle,rgba(88,201,138,.32),rgba(88,201,138,.07) 44%,rgba(88,201,138,0) 70%)",
+    "orb2": "radial-gradient(circle,rgba(60,190,170,.20),rgba(60,190,170,0) 68%)",
+    "orb3": "radial-gradient(circle,rgba(180,200,90,.16),rgba(180,200,90,0) 68%)"
+   }
+  },
+  {
+   "id": "mono",
+   "name": "极简黑白",
+   "desc": "克制黑白灰：低干扰、高级感，适合访谈/观点/品牌纪录片。",
+   "palette": {
+    "bg": "#0a0a0a", "bg2": "#141414", "ink": "#f5f5f5", "muted": "#b0b0b0",
+    "accent": "#4f4f4f", "accent2": "#a8a8a8", "accent_rgb": "168,168,168",
+    "accent_ink": "#222222", "soft": "#efefef", "panel": "#161616",
+    "winbar_top": "#242424", "winbar_bottom": "#161616", "viewport": "#f2f2f0"
+   },
+   "caption": {
+    "color": "#ffffff", "highlight": "#ffffff", "weight": 700,
+    "shadow": "0 3px 18px rgba(0,0,0,.98),0 0 2px rgba(0,0,0,.9)"
+   },
+   "radius": {"window": "12px", "rail": "10px", "card": "10px"},
+   "glow": {
+    "color": "rgba(255,255,255,.07)",
+    "orb1": "radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,.04) 44%,rgba(255,255,255,0) 70%)",
+    "orb2": "radial-gradient(circle,rgba(180,180,180,.12),rgba(180,180,180,0) 68%)",
+    "orb3": "radial-gradient(circle,rgba(120,120,120,.12),rgba(120,120,120,0) 68%)"
+   }
+  }
+ ]
+}

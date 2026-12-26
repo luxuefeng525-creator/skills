@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+envs/
+
+# 运行产物
+out/
+projects/
+*.log
+*.tmp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 评测临时产物
+evals/prompts/

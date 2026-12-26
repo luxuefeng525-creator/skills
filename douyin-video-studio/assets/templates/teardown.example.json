@@ -1,0 +1,32 @@
+{
+  "_doc": "自测示例（示例数据，非真实采集；仅用于验证 viral_teardown.py 的字段与口径）",
+  "reference": {
+    "platform": "douyin",
+    "url": "",
+    "author": "示例-软件测评号",
+    "title": "电脑越用越卡？别急着重装",
+    "duration": 28.0,
+    "published": "",
+    "metrics": { "likes": 120000, "comments": 3000, "shares": 8000, "saves": 5000 },
+    "category": "tech"
+  },
+  "hook": {
+    "end": 3.0,
+    "type": "pain_point",
+    "text": "电脑越用越卡？别急着重装",
+    "visual": "黑底大字 + 进度圈卡在 99%",
+    "payoff_at": 2.6
+  },
+  "shots": [
+    { "t0": 0.0, "t1": 2.6, "visual": "黑底大字+卡顿进度圈", "shot_size": "特写", "camera": "hook_punch", "text": "电脑越用越卡？别急着重装", "sfx": "impact", "transition": "cut" },
+    { "t0": 2.6, "t1": 6.4, "visual": "任务管理器内存条飙满", "shot_size": "近景", "camera": "push_in", "text": "先别重装，三个地方一看就懂。", "sfx": "whoosh", "transition": "blur_dissolve" },
+    { "t0": 6.4, "t1": 11.0, "visual": "软件首页总览，光标移到自检按钮", "shot_size": "中景", "camera": "dolly_in", "text": "第一步，看总览：内存、磁盘、自检一眼清。", "sfx": "whoosh", "transition": "zoom_punch" },
+    { "t0": 11.0, "t1": 15.2, "visual": "内存页列表滚动", "shot_size": "中景", "camera": "pan_right", "text": "第二步，只看谁在占内存，不自动杀。", "sfx": "pop", "transition": "whip_left" },
+    { "t0": 15.2, "t1": 19.6, "visual": "磁盘扫描结果高亮", "shot_size": "特写", "camera": "snap_zoom", "text": "第三步，只读扫描，四块盘一次看清。", "sfx": "ding", "transition": "whip_right" },
+    { "t0": 19.6, "t1": 24.0, "visual": "清理前确认按钮+回收站数字", "shot_size": "特写", "camera": "snap_zoom", "text": "要清什么，先让你确认，还能回滚。", "sfx": "click", "transition": "whip_left" },
+    { "t0": 24.0, "t1": 28.0, "visual": "软件主界面定格，底部一行字", "shot_size": "全景", "camera": "pull_out", "text": "只读优先，你点头它才动手。", "sfx": "chime", "transition": "blur_dissolve" }
+  ],
+  "formula_hint": "",
+  "strengths": ["3 秒内给痛点+否定常识，留人", "每一步只讲一个动作，信息密度稳", "结尾一句话回扣信任点"],
+  "weak_spots": ["第 4 镜偏长，可切一个特写"]
+}

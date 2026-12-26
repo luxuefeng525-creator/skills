@@ -1,0 +1,27 @@
+{
+  "_doc": "影视级运镜预设目录：何时用哪种运镜。app.js 按 preset 名做确定性变换（window.setTime 内计算，无 CSS 动画/随机数）；plan_direction.py 按 场景角色(role) × 类目(camera_prefs) × 强度(k) 自动分配。z=缩放，dx/dy=平移（占窗口宽高比例），fx/fy=变焦锚点（0~1，0.5 为中心）。",
+  "presets": {
+    "hook_punch": { "label": "开场冲击推", "roles": ["hook"], "z": [1.16, 1.02], "desc": "0.22s 内从 1.16 急收到 1.02，配合轻微震动与冲击音：抓住黄金三秒第一眼", "sfx": "impact" },
+    "snap_zoom":   { "label": "急推定格", "roles": ["proof", "reveal"], "z": [1.0, 1.14], "desc": "0.3s 急推到焦点锚点后缓漂：强调数据、结果、关键结论", "sfx": "ding" },
+    "dolly_in":    { "label": "推轨推进", "roles": ["demo", "proof"], "z": [1.0, 1.16], "desc": "沿镜头轴持续推进到焦点：演示操作、功能特写、干货讲解", "sfx": "whoosh" },
+    "push_in":     { "label": "缓推聚焦", "roles": ["pain", "info", "ending"], "z": [1.0, 1.08], "desc": "慢速推近+轻微上移：娓娓道来、痛点铺垫、收束", "sfx": null },
+    "pull_out":    { "label": "拉远揭示", "roles": ["reveal", "ending"], "z": [1.10, 1.0], "desc": "从局部拉到全景：揭示答案、总结、片尾", "sfx": "chime" },
+    "pan_right":   { "label": "横移右摇", "roles": ["demo", "info"], "z": [1.07, 1.07], "dx": [-0.03, 0.03], "desc": "保持1.07倍裁切向右平移：浏览界面、清单横向阅读", "sfx": "whoosh" },
+    "pan_left":    { "label": "横移左摇", "roles": ["demo", "info"], "z": [1.07, 1.07], "dx": [0.03, -0.03], "desc": "向左平移：与上一镜形成对切方向感", "sfx": "whoosh" },
+    "tilt_up":     { "label": "上摇", "roles": ["info", "demo"], "z": [1.06, 1.06], "dy": [0.032, -0.032], "desc": "自下而上摇镜：从标题到正文、从概览到细节", "sfx": "whoosh" },
+    "orbit":       { "label": "环绕微转", "roles": ["demo", "reveal"], "z": [1.05, 1.09], "rot": [-0.8, 0.8], "desc": "轻微旋转+推进：产品展示、美感镜头，显得有空间感", "sfx": null },
+    "parallax":    { "label": "视差漂移", "roles": ["demo", "info"], "z": [1.04, 1.08], "dx": [-0.014, 0.014], "desc": "窗口轻移同时背景光斑反向偏移：增强层次，适合长句", "sfx": null },
+    "rack_focus":  { "label": "移焦入画", "roles": ["pain", "reveal"], "z": [1.0, 1.06], "blur": [7, 0], "desc": "开场 0.3s 从虚到实（blur 7px→0）：切题、转场后重新聚焦", "sfx": null },
+    "float":       { "label": "漂浮", "roles": ["info"], "z": [1.03, 1.03], "dy": [-0.01, 0.01], "desc": "极缓上下漂浮：安静段落、背景说明", "sfx": null },
+    "breathe":     { "label": "呼吸感", "roles": ["ending", "info"], "z": [1.0, 1.018], "desc": "极慢缩放呼吸：情感叙事、片尾停留", "sfx": null }
+  },
+  "transitions": {
+    "cut":          { "label": "硬切", "dur": 0.0, "desc": "无转场，用于同场景连续句" },
+    "push_up":      { "label": "上推入场", "dur": 0.32, "desc": "y +32px→0 + 透明度 0.3→1：最稳妥的常规切场" },
+    "zoom_punch":   { "label": "冲击缩放", "dur": 0.26, "desc": "scale 1.10→1 + 透明度 0.55→1：转折、揭示、进入演示" },
+    "whip_left":    { "label": "左甩入", "dur": 0.30, "desc": "x +14%W→0 + blur 12→0：快节奏同角色切镜" },
+    "whip_right":   { "label": "右甩入", "dur": 0.30, "desc": "x -14%W→0 + blur 12→0：与上一镜反向" },
+    "flash":        { "label": "闪白", "dur": 0.30, "desc": "白闪 0→0.55→0 + 轻微缩放：只用于揭晓/标题，10 秒内最多 1 次" },
+    "blur_dissolve":{ "label": "虚化溶入", "dur": 0.38, "desc": "blur 16→0 + 透明度 0→1：情绪/痛点段切入，克制高级" }
+  }
+}

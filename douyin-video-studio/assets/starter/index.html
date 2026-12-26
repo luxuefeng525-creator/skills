@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>douyin-video-studio · starter</title>
+<link rel="stylesheet" href="style.css">
+<script src="profile.js"></script>
+<script src="timeline.js"></script>
+<script src="captions.js"></script>
+<script src="direction.js"></script>
+</head>
+<body>
+<div id="stage">
+  <div class="bg">
+    <div class="orb o1" id="orb1"></div>
+    <div class="orb o2" id="orb2"></div>
+    <div class="orb o3" id="orb3"></div>
+    <div id="dots"></div>
+    <div id="vig"></div>
+  </div>
+  <div id="ptrack"><i id="pbar"></i></div>
+
+  <div id="header">
+    <div class="eyebrow"><i></i><span id="eb-text"></span></div>
+    <div id="title"></div>
+    <div id="sub"></div>
+  </div>
+
+  <div id="win">
+    <div class="winbar"><i></i><i></i><i></i><span id="win-title">演示窗口 · 替换为真机录屏 / 截图</span></div>
+    <div class="viewport">
+      <div id="cam" class="cam">
+        <div class="demo">
+          <div class="demo-top">
+            <span class="pill">画面占位 · 内容安全区</span>
+            <b id="demo-kpi">0</b><em>%</em>
+          </div>
+          <div class="demo-cards">
+            <div class="dc"><i></i><div><b>卡片标题一</b><span>这里放真机界面里的真实读数</span></div></div>
+            <div class="dc"><i></i><div><b>卡片标题二</b><span>高亮框与标注由时间轴驱动</span></div></div>
+            <div class="dc"><i></i><div><b>卡片标题三</b><span>横竖屏共用同一份 timeline.json</span></div></div>
+          </div>
+          <div class="demo-bars"><i id="bar1"></i><i id="bar2"></i><i id="bar3"></i></div>
+        </div>
+      </div>
+    </div>
+    <div id="sheen"><i></i></div>
+  </div>
+
+  <div id="rail"></div>
+  <div id="shelf"><div id="caption"></div></div>
+  <div id="flash"></div>
+  <div id="grain"></div>
+  <div id="debug"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

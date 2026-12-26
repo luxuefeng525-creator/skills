@@ -1,0 +1,106 @@
+{
+  "_doc": "类目风格包：所有类目先拆爆款再做视频；类目决定 节奏 / 运镜强度 / 镜头偏好 / 转场 / 音效密度 / 黄金三秒钩子类型 / 字幕入场。intensity 0.5（克制）~ 1.4（强节奏），用于缩放运镜幅度与冲击音效。keywords 用于 brief 未指定类目时自动归类。",
+  "version": 1,
+  "categories": {
+    "general": {
+      "label": "通用口播 / 演示",
+      "keywords": [],
+      "intensity": 0.8,
+      "camera_prefs": ["push_in", "pan_right", "dolly_in", "pull_out", "parallax"],
+      "transitions": ["push_up", "blur_dissolve", "whip_left", "zoom_punch"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -19, "tick": true, "reveal": "ding", "ending": "chime", "density_per_10s": 7 },
+      "hook_types": ["pain_point", "question", "benefit"],
+      "caption_anim": "fade_up"
+    },
+    "tech": {
+      "label": "科技 / 数码 / 软件演示",
+      "keywords": ["电脑", "软件", "系统", "手机", "数码", "实测", "演示", "功能", "工具", "app", "ai", "模型", "清理", "内存", "磁盘", "教程", "安装", "下载", "效率", "硬件", "测评"],
+      "intensity": 1.0,
+      "camera_prefs": ["dolly_in", "snap_zoom", "pan_right", "parallax", "pull_out"],
+      "transitions": ["zoom_punch", "whip_left", "blur_dissolve", "push_up"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -18, "tick": true, "reveal": "ding", "ending": "chime", "density_per_10s": 8 },
+      "hook_types": ["pain_point", "result_first", "contrarian"],
+      "caption_anim": "pop"
+    },
+    "knowledge": {
+      "label": "知识科普 / 教程",
+      "keywords": ["教程", "怎么", "如何", "为什么", "原理", "步骤", "方法", "入门", "零基础", "学会", "技巧", "知识", "科普", "讲解", "公式", "思维"],
+      "intensity": 0.75,
+      "camera_prefs": ["push_in", "pan_right", "tilt_up", "pull_out", "rack_focus"],
+      "transitions": ["push_up", "blur_dissolve", "zoom_punch"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "click", "accent_gain": -18, "tick": true, "reveal": "ding", "ending": "chime", "density_per_10s": 6 },
+      "hook_types": ["question", "contrarian", "number_list"],
+      "caption_anim": "fade_up"
+    },
+    "food": {
+      "label": "美食 / 餐饮探店",
+      "keywords": ["吃", "美食", "店", "菜", "火锅", "咖啡", "探店", "配方", "做法", "味道", "下饭", "厨房", "零食", "奶茶"],
+      "intensity": 1.0,
+      "camera_prefs": ["push_in", "orbit", "pan_left", "dolly_in", "snap_zoom"],
+      "transitions": ["zoom_punch", "whip_right", "push_up", "blur_dissolve"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -18, "tick": false, "reveal": "ding", "ending": "chime", "density_per_10s": 7 },
+      "hook_types": ["result_first", "identity_callout", "pain_point"],
+      "caption_anim": "pop"
+    },
+    "beauty": {
+      "label": "美妆 / 个护",
+      "keywords": ["妆", "护肤", "口红", "粉底", "防晒", "美白", "皮肤", "发型", "面膜", "眼影", "香水", "变美"],
+      "intensity": 0.85,
+      "camera_prefs": ["orbit", "push_in", "pull_out", "pan_left"],
+      "transitions": ["blur_dissolve", "push_up", "zoom_punch"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -19, "tick": false, "reveal": "ding", "ending": "chime", "density_per_10s": 6 },
+      "hook_types": ["contrarian", "result_first", "identity_callout"],
+      "caption_anim": "fade_up"
+    },
+    "ecommerce": {
+      "label": "电商带货 / 好物",
+      "keywords": ["买", "价格", "优惠", "链接", "同款", "好物", "推荐", "下单", "便宜", "性价比", "优惠券", "到手", "开箱", "种草"],
+      "intensity": 1.25,
+      "camera_prefs": ["snap_zoom", "dolly_in", "orbit", "push_in", "hook_punch"],
+      "transitions": ["zoom_punch", "whip_right", "whip_left", "push_up"],
+      "sfx": { "open": "whoosh", "transition": "whip", "accent": "pop", "accent_gain": -17, "tick": false, "reveal": "ding", "ending": "chime", "density_per_10s": 9 },
+      "hook_types": ["result_first", "number_list", "benefit"],
+      "caption_anim": "pop"
+    },
+    "travel": {
+      "label": "旅行 / 生活方式",
+      "keywords": ["旅行", "旅游", "景点", "酒店", "路线", "攻略", "打卡", "风景", "自驾", "民宿", "露营"],
+      "intensity": 0.9,
+      "camera_prefs": ["dolly_in", "pan_right", "pull_out", "parallax", "orbit"],
+      "transitions": ["blur_dissolve", "push_up", "whip_left", "zoom_punch"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -19, "tick": false, "reveal": "ding", "ending": "chime", "density_per_10s": 6 },
+      "hook_types": ["result_first", "question", "identity_callout"],
+      "caption_anim": "fade_up"
+    },
+    "story": {
+      "label": "剧情 / 情感 / 故事",
+      "keywords": ["故事", "那天", "后来", "情感", "恋爱", "分手", "遗憾", "回忆", "深夜", "想你", "离开"],
+      "intensity": 0.65,
+      "camera_prefs": ["push_in", "breathe", "orbit", "rack_focus", "pull_out"],
+      "transitions": ["blur_dissolve", "push_up"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -23, "tick": false, "reveal": "ding", "ending": "chime", "density_per_10s": 4 },
+      "hook_types": ["pain_point", "contrarian", "question"],
+      "caption_anim": "fade_up"
+    },
+    "finance": {
+      "label": "财经 / 职场 / 商业",
+      "keywords": ["赚钱", "副业", "工资", "理财", "股票", "基金", "职场", "面试", "简历", "老板", "商业", "利润", "存钱", "收入", "涨薪"],
+      "intensity": 0.9,
+      "camera_prefs": ["push_in", "parallax", "snap_zoom", "pull_out", "pan_right"],
+      "transitions": ["push_up", "zoom_punch", "blur_dissolve"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "click", "accent_gain": -18, "tick": true, "reveal": "ding", "ending": "chime", "density_per_10s": 6 },
+      "hook_types": ["number_list", "contrarian", "pain_point"],
+      "caption_anim": "fade_up"
+    },
+    "education": {
+      "label": "教育 / 亲子 / 母婴",
+      "keywords": ["孩子", "宝宝", "学习", "成绩", "家长", "老师", "课程", "育儿", "绘本", "作业", "考试", "亲子"],
+      "intensity": 0.7,
+      "camera_prefs": ["push_in", "pan_right", "pull_out", "orbit", "tilt_up"],
+      "transitions": ["blur_dissolve", "push_up", "zoom_punch"],
+      "sfx": { "open": "whoosh", "transition": "whoosh", "accent": "pop", "accent_gain": -20, "tick": false, "reveal": "ding", "ending": "chime", "density_per_10s": 5 },
+      "hook_types": ["pain_point", "question", "identity_callout"],
+      "caption_anim": "fade_up"
+    }
+  }
+}

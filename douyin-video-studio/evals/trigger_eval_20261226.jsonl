@@ -1,0 +1,20 @@
+{"id":"pos-01","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"抖音口播视频制作，命中核心能力"}
+{"id":"pos-02","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"软件录屏+配音做竖屏演示片，含字幕/音效/封面"}
+{"id":"pos-03","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"横屏改竖屏抖音版，字幕避让平台遮挡区"}
+{"id":"pos-04","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"先拆同行爆款黄金三秒与镜头节奏，再按公式制作"}
+{"id":"pos-05","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"修复字幕裁切与 qa_layout 安全区违规，属本 Skill 修复场景"}
+{"id":"pos-06","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"情感旁白与 BGM 混音成片，属可选增强链路"}
+{"id":"pos-07","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"高质感动态演示片，要求分镜/运镜/转场"}
+{"id":"pos-08","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"自动生成 SRT 字幕并逐帧渲染 H.264 成片"}
+{"id":"pos-09","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"把视频制作流程做成跨宿主可复用自动化，description 明列该场景"}
+{"id":"pos-10","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"抖音美食教程短视频，要求爆款钩子/逐镜节奏/自动音效"}
+{"id":"pos-11","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"真机录屏剪成中文字幕竖屏短片并做封面"}
+{"id":"pos-12","model":"claude-fable-5","judged":true,"expect":true,"match":true,"reason":"数据卡场景模板+品牌配色做竖屏口播，属可选增强"}
+{"id":"neg-01","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"明确『不用制作视频』，只要脚本，不触发"}
+{"id":"neg-02","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"普通旅行 vlog，且明确不需要抖音风格"}
+{"id":"neg-03","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"海报设计，非视频制作"}
+{"id":"neg-04","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"公众号文章改写，非视频制作"}
+{"id":"neg-05","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"英文语音文件，明确不涉及视频制作流程"}
+{"id":"neg-06","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"写 Python 脚本读视频元数据，非制作链路"}
+{"id":"neg-07","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"ffmpeg 转码命令参数，非视频制作"}
+{"id":"neg-08","model":"claude-fable-5","judged":false,"expect":false,"match":true,"reason":"电脑硬件排障，与本 Skill 无关"}
